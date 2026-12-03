@@ -1,6 +1,6 @@
 # Avian quiz integration: local review notes
 
-3 December 2026. Local review at http://127.0.0.1:5173/ — choose Find my birds on Home or in Your Nest. Production has not been changed, no commit/push/deployment was performed for this integration, and the private source Site remains unchanged.
+3 December 2026. Original local review notes for the quiz integration. The approved release is now live at https://birdsong-iota.vercel.app/ — choose Find my birds on Home or in Your Nest. See `launch-notes-2026-12-03.md` for production verification. The private source Site remains unchanged.
 
 ## Verified
 
@@ -21,4 +21,4 @@
 - Existing game species use current Birdsong illustrations; quiz-only species use restyled symbolic source portraits, not new collectible birds or species-accurate field-guide illustrations. A dedicated consistent 35-species illustration pass is future work.
 - Browser-local answers are not accounts or cross-device sync; no automatic migration of private Site answers across domains. The existing app still uses browser-local game progress/recordings.
 - Physical iPhone/Android testing and participant usability studies remain. Browser QA is not evidence of long-term retention or real-world learning.
-- Next authorized launch must complete the retained website launch checklist. Branded production OG art, social metadata and live crawler/debugger checks have not been performed as part of this local quiz review; the production index is unchanged.
+- The required social image, metadata and live crawler checks are complete in the launch record. Meta and LinkedIn debugger inspection requires login; platform cache refresh remains unverified.

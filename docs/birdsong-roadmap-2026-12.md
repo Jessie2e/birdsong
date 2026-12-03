@@ -17,10 +17,10 @@ The strongest near-term move is a small, observable beta with the existing exper
 | Music | Nine approved chirps for eight birds; songs/phrases remain available; four-lane DJ defaults to 120 BPM and Woodland tap; named arrangements and phrase editing | There are no shared/cloud music libraries or audio-file exports for finished mixes. |
 | Explore | In-browser recording and identification, automatic Find Birds after stop, nearby/field guide features, personal saved calls | Outdoor recognition is a noncommercial beta. Physical iPhone/Android capture and inference reliability need testing; this is not a claim of Merlin-equivalent accuracy. Live nearby results depend on the host eBird key. |
 | Your Nest | Flock, Bird Bestie, care, small activities and original reflective oracle | Many activities exist; navigation and return value should be tested with newcomers. |
-| Avian quiz, this update | Original v3's 46 prompts, 35 symbolic species, exact scoring, optional profile and full readings adapted into Birdsong; separate local answers; no game rewards | Local review build, not yet published. The 35 quiz species do not expand the 22-species game catalog. Personality profiles are designed symbols, not validated measurements. |
+| Avian quiz, this update | Original v3's 46 prompts, 35 symbolic species, exact scoring, optional profile and full readings adapted into Birdsong; separate local answers; no game rewards | Released 3 December 2026; see the launch record. The 35 quiz species do not expand the 22-species game catalog. Personality profiles are designed symbols, not validated measurements. |
 | Product infrastructure | Working React/Vite app and established Vercel deployment | No accounts, cross-device sync, checkout, entitlement service, or verified retention funnel. Browser data clearing can remove progress and personal recordings. |
 
-Existing production before this review: https://birdsong-iota.vercel.app, main branch release 27762e6. The private quiz source remains separate and unchanged. Its answers cannot automatically transfer between origins.
+Production baseline before this release: https://birdsong-iota.vercel.app, main branch release 27762e6. The private quiz source remains separate and unchanged. Its answers cannot automatically transfer between origins.
 
 ## A practical twelve-week path
 
@@ -55,7 +55,7 @@ The first questions are: Can a newcomer finish a flight? Do they understand the 
 - The current BirdNET 2.4 model is CC BY-NC-SA 4.0. Before a commercial release, confirm an appropriate license or replacement with the provider. A separate free feature or separate paid area does not by itself settle the licensing question. Official model documentation: https://birdnet-team.github.io/BirdNET-Analyzer/stable/models.html
 - Open-Meteo's public free API is noncommercial; its commercial offering uses a licensed customer endpoint. Confirm the terms applicable to the geocoding service Birdsong uses. https://open-meteo.com/en/pricing
 - Review each recording and derivative's actual license/attribution. Do not assume every recording has the same terms. CC BY-SA and public-domain assets have different conditions from noncommercial material. Keep approved source/license/edit metadata with the files and confirm any commercial packaging approach before launch.
-- Complete `docs/website-launch-checklist.md` before the next launch: branded 1200 × 630 OG image, complete absolute production metadata, real-domain/crawler checks and a debugger check where accessible. The existing index currently has only basic title/favicon metadata; this launch work is outstanding and no production publication is claimed in this update.
+- The 3 December release includes the required branded 1200 × 630 OG image, full production metadata and real-domain/crawler verification. Meta and LinkedIn debugger inspection requires login, so platform caches are not verified. See `launch-notes-2026-12-03.md` and recheck the retained checklist for future brand/domain/social changes.
 - Physical-device testing, backup/recovery, clear privacy/save explanations and ongoing content QA matter more than more rewards right now.
 
 ## Decisions for our review
