@@ -50,3 +50,9 @@ Platform cache refresh and the final in-platform rendered card are **not verifie
 - Ignored local artifacts: `artifacts/avian-quiz`, `artifacts/sky-quiz`, `artifacts/avian-live`, and `artifacts/social-preview` contain screenshots, reports, print example, crop/thumbnail and debugger-access evidence.
 
 The original private quiz Site remains unchanged. Existing bird-learning criteria, collection, personal audio, scoring and saved mixes are preserved. No accounts, purchases or new monetization were introduced in this release.
+
+## Follow-up — Nest ordering and crescent face
+
+Owner-requested refinement: the Avian Big Three card now appears directly beneath the Your Nest header, followed by the existing Bird Bestie/Pip panel. The crescent has two closed eyes and a smile positioned in the filled interior. Browser geometry checks include the face's stroke margins inside the moon path.
+
+Local build and interaction checks passed at 360×640, 390×844, 624×1046, 768×1024, 1081×1046 and 1440×1000: section order, face containment, sky animation pause/resume, reduced motion, keyboard quiz entry and no horizontal overflow/runtime errors. Social image, production metadata, domain and providers are unchanged. `scripts/sky-quiz-browser.mjs` accepts `BIRDSONG_PREVIEW_URL` for final-domain verification. This follow-up is published through the same main-branch deployment workflow; existing debugger login/cache limits remain as documented above.
