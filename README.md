@@ -90,3 +90,9 @@ Approved cuts in `src/data/dj-chirps.json` and `public/audio/chirps` are include
 Run the local Vite server and open `/?workbench=audio` to edit the shared library. Choose/reopen a source, trim and preview, then explicitly approve and choose Add to DJ library. Drafts are private project-local files in ignored `.birdsong-library`; approving writes a credited, checksummed WAV into the production library. Editing an approved sound makes a copy. The authoring UI and save API are development-only; they are not published. Committing and deploying approved assets makes them available on the live site.
 
 Listen outside automatically runs Find Birds when microphone recording stops, including the 45-second limit. The microphone is released before local analysis starts. Short/invalid clips show a helpful error; manual Find Birds remains available for retry or uploaded files. No microphone audio is uploaded.
+
+## Avian Big Three quiz (local review)
+
+Home's optional quiz invitation and Your Nest open the Birdsong-styled Avian Big Three. The source v3's 46 questions, 35 archetypes, four readings, optional symbolic profile, ranking and detailed report are preserved. Answers save under a separate browser-local key, with resume, review, retake and print. This activity awards no collection or learning progress. Existing catalog birds use Birdsong artwork; quiz-only species retain stylized symbolic portraits and are not added to gameplay. The original private Site is unchanged.
+
+See `docs/avian-quiz-source.md` for provenance, `docs/birdsong-roadmap-2026-12.md` for the product assessment and proposed milestone schedule, and `docs/website-launch-checklist.md` before the next authorized publication. This integration has not been deployed.

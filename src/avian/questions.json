@@ -1,0 +1,1887 @@
+{
+  "version": 3,
+  "sections": [
+    "Essential Self — Your Nature",
+    "Emotional Self — Your Inner World",
+    "Outward Self — Your Expression",
+    "Seasonal Bird — Your Current Chapter",
+    "Symbolic Reflection"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "What is your signature superpower that people rely on you for?",
+      "legacyId": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Pattern recognition — I see what's going on beneath the surface.",
+          "signals": [
+            "OBS",
+            "INT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Adaptability — I figure out how to make things work in almost any situation.",
+          "signals": [
+            "FLEX",
+            "EXP"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Decisive execution — I cut through the noise and get things done.",
+          "signals": [
+            "ACT",
+            "ACH"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Cohesion and care — I help hold people, spaces, and projects together.",
+          "signals": [
+            "CARE",
+            "SOC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "When you imagine a life that truly suits you, what matters most?",
+      "legacyId": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Freedom to make my own choices and follow my curiosity.",
+          "signals": [
+            "IND",
+            "EXP"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Stability, meaningful relationships, and a place where I belong.",
+          "signals": [
+            "SEC",
+            "CARE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "The opportunity to create, achieve, and leave something behind.",
+          "signals": [
+            "ACH",
+            "CRE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Understanding the world and having room to think deeply.",
+          "signals": [
+            "INT",
+            "OBS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "When do you feel most genuinely like yourself?",
+      "legacyId": 4,
+      "options": [
+        {
+          "id": "A",
+          "text": "When I'm completely free to explore an idea or possibility.",
+          "signals": [
+            "IND",
+            "EXP"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "When I'm contributing to something or someone I care about.",
+          "signals": [
+            "CARE",
+            "SOC"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "When I'm creating something that feels uniquely mine.",
+          "signals": [
+            "CRE",
+            "ACH"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "When I can observe, understand, and reflect without pressure.",
+          "signals": [
+            "INT",
+            "OBS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "When someone praises you, which compliment means the most?",
+      "legacyId": 6,
+      "options": [
+        {
+          "id": "A",
+          "text": "\"You always know how to figure things out.\"",
+          "signals": [
+            "OBS",
+            "DEL"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "\"I feel safe and understood around you.\"",
+          "signals": [
+            "CARE",
+            "SENS"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "\"You're unlike anyone I've ever met.\"",
+          "signals": [
+            "CRE",
+            "IND"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "\"You accomplish things other people only talk about.\"",
+          "signals": [
+            "ACH",
+            "ACT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "What makes an accomplishment truly satisfying?",
+      "legacyId": 7,
+      "options": [
+        {
+          "id": "A",
+          "text": "Knowing I mastered something difficult through effort and persistence.",
+          "signals": [
+            "ACH",
+            "SYS"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Discovering an unexpected solution nobody else considered.",
+          "signals": [
+            "CRE",
+            "OBS"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Seeing that my work improved someone else's life.",
+          "signals": [
+            "CARE",
+            "SOC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Knowing I did it independently, on my own terms.",
+          "signals": [
+            "IND",
+            "ACT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "What does your inner monologue sound like when you're alone with a hard problem?",
+      "legacyId": 8,
+      "options": [
+        {
+          "id": "A",
+          "text": "\"What's the fastest, cleanest move to solve this right now?\"",
+          "signals": [
+            "ACT",
+            "ACH"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "\"Let me step back and examine every angle before I touch anything.\"",
+          "signals": [
+            "OBS",
+            "DEL"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "\"How do I build a system so this stops happening?\"",
+          "signals": [
+            "SYS",
+            "SEC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "\"There has to be a clever workaround nobody has tried.\"",
+          "signals": [
+            "CRE",
+            "FLEX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "When you're learning something completely unfamiliar, what do you instinctively do first?",
+      "legacyId": 9,
+      "options": [
+        {
+          "id": "A",
+          "text": "Jump in and experiment, learning from what happens.",
+          "signals": [
+            "EXP",
+            "ACT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Research it thoroughly before trying anything.",
+          "signals": [
+            "OBS",
+            "DEL"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Find an organized tutorial or established method.",
+          "signals": [
+            "SYS",
+            "SEC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Ask questions, discuss possibilities, and learn from other people.",
+          "signals": [
+            "SOC",
+            "EXPRE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "When someone challenges a belief you've held for years, how do you respond?",
+      "legacyId": 10,
+      "options": [
+        {
+          "id": "A",
+          "text": "I become curious and genuinely want to understand their reasoning.",
+          "signals": [
+            "EXP",
+            "SOC"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I examine the evidence privately before deciding what I think.",
+          "signals": [
+            "DEL",
+            "INT"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I defend my position until someone gives me a compelling reason to change.",
+          "signals": [
+            "ASSERT",
+            "SEC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I'm comfortable revising my beliefs; changing my mind can be exciting.",
+          "signals": [
+            "FLEX",
+            "CRE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "What kind of problem can absorb your attention for hours?",
+      "legacyId": 11,
+      "options": [
+        {
+          "id": "A",
+          "text": "A complex mystery with patterns to uncover.",
+          "signals": [
+            "OBS",
+            "INT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "A creative challenge with countless possible outcomes.",
+          "signals": [
+            "CRE",
+            "EXP"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "A practical challenge requiring hands-on improvements.",
+          "signals": [
+            "SYS",
+            "ACT"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "A difficult goal that demands skill, focus, and perseverance.",
+          "signals": [
+            "ACH",
+            "DEL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "When intuition and evidence disagree, what usually guides your decision?",
+      "legacyId": 12,
+      "options": [
+        {
+          "id": "A",
+          "text": "I follow the available evidence, even if it feels uncomfortable.",
+          "signals": [
+            "DEL",
+            "OBS"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I trust my instincts because they've guided me before.",
+          "signals": [
+            "INT",
+            "ACT"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I gather more information until I understand the contradiction.",
+          "signals": [
+            "OBS",
+            "SEC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I make a provisional choice and adjust as new information appears.",
+          "signals": [
+            "FLEX",
+            "ACT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "How do you naturally look at the big picture of life?",
+      "legacyId": 13,
+      "options": [
+        {
+          "id": "A",
+          "text": "Strategically — I'm always looking ahead to the next opportunity.",
+          "signals": [
+            "ACH",
+            "ACT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Analytically — I notice human behavior, contradictions, and hidden patterns.",
+          "signals": [
+            "OBS",
+            "CRE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Philosophically — I prefer patience and allowing clarity to emerge.",
+          "signals": [
+            "DEL",
+            "INT"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Experimentally — I see life as a series of possibilities and reinventions.",
+          "signals": [
+            "EXP",
+            "FLEX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "Which environment helps you feel most creative and engaged?",
+      "legacyId": 32,
+      "options": [
+        {
+          "id": "A",
+          "text": "A quiet, secluded place where I can focus without interruption.",
+          "signals": [
+            "INT",
+            "DEL"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "A lively environment filled with ideas, people, and unexpected stimulation.",
+          "signals": [
+            "SOC",
+            "CRE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "A familiar, organized space where everything I need has a place.",
+          "signals": [
+            "SYS",
+            "SEC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Somewhere outdoors or in motion, surrounded by changing sights and sounds.",
+          "signals": [
+            "EXP",
+            "FLEX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "section": 0,
+      "layer": "Essential Self",
+      "prompt": "If you had no alarms, jobs, or social obligations for two weeks, when would your mind naturally come alive?",
+      "legacyId": 29,
+      "context": "chronotype",
+      "options": [
+        {
+          "id": "A",
+          "text": "First light or early morning — I love the quiet before everyone wakes up.",
+          "signals": []
+        },
+        {
+          "id": "B",
+          "text": "Midmorning through afternoon — steady daylight feels natural.",
+          "signals": []
+        },
+        {
+          "id": "C",
+          "text": "Dusk and twilight — my creativity often wakes up as the sun goes down.",
+          "signals": []
+        },
+        {
+          "id": "D",
+          "text": "Late night — darkness and silence help my thoughts come alive.",
+          "signals": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When you're faced with a major decision, which possibility unsettles you most?",
+      "legacyId": 3,
+      "options": [
+        {
+          "id": "A",
+          "text": "Losing control over my choices or becoming dependent on someone else.",
+          "signals": [
+            "AUTONOMY",
+            "SECURITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Failing at something important and not fulfilling my potential.",
+          "signals": [
+            "REASSURANCE",
+            "SENSITIVITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Making the wrong choice because I wasn't sufficiently prepared.",
+          "signals": [
+            "SECURITY",
+            "ATTUNEMENT"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Losing a meaningful connection or disappointing someone who depends on me.",
+          "signals": [
+            "BOND",
+            "REASSURANCE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "How do you naturally show someone you love them?",
+      "legacyId": 16,
+      "options": [
+        {
+          "id": "A",
+          "text": "I solve problems and step in when they need practical help.",
+          "signals": [
+            "BOND",
+            "ATTUNEMENT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I create comfort, consistency, and thoughtful everyday gestures.",
+          "signals": [
+            "SECURITY",
+            "BOND"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I share experiences, conversations, adventures, or discoveries.",
+          "signals": [
+            "OPENNESS",
+            "BOND"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I listen carefully and remember details they may not realize I noticed.",
+          "signals": [
+            "ATTUNEMENT",
+            "SENSITIVITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When someone you care about needs more than you can comfortably give, what happens?",
+      "legacyId": 18,
+      "options": [
+        {
+          "id": "A",
+          "text": "I help anyway, even if it means sacrificing my own time or energy.",
+          "signals": [
+            "BOND",
+            "REASSURANCE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I explain my limits and try to find a sustainable compromise.",
+          "signals": [
+            "AUTONOMY",
+            "OPENNESS"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I pull back because I need to protect my independence.",
+          "signals": [
+            "AUTONOMY",
+            "RECOVERY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I look for another way to help that doesn't require carrying everything myself.",
+          "signals": [
+            "ATTUNEMENT",
+            "AUTONOMY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "What kind of energy in another person helps you thrive?",
+      "legacyId": 20,
+      "options": [
+        {
+          "id": "A",
+          "text": "Calmness, patience, and emotional steadiness.",
+          "signals": [
+            "SECURITY",
+            "RECOVERY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Curiosity, wit, and intellectual playfulness.",
+          "signals": [
+            "OPENNESS",
+            "AUTONOMY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Warmth, emotional openness, and gentle encouragement.",
+          "signals": [
+            "BOND",
+            "OPENNESS"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Independence, competence, and mutual respect for boundaries.",
+          "signals": [
+            "AUTONOMY",
+            "SECURITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When a friend crosses an important boundary, what happens?",
+      "legacyId": 22,
+      "options": [
+        {
+          "id": "A",
+          "text": "I address it immediately and clearly.",
+          "signals": [
+            "OPENNESS",
+            "SECURITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I remember what happened and quietly change how much I trust them.",
+          "signals": [
+            "ATTUNEMENT",
+            "SECURITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I create distance rather than having a confrontation.",
+          "signals": [
+            "AUTONOMY",
+            "RECOVERY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I explain the issue once and, if necessary, move on.",
+          "signals": [
+            "AUTONOMY",
+            "OPENNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "What is your most common vulnerability in a close relationship?",
+      "legacyId": 23,
+      "options": [
+        {
+          "id": "A",
+          "text": "Taking on too much responsibility until I become overwhelmed.",
+          "signals": [
+            "BOND",
+            "REASSURANCE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Overanalyzing subtle changes and imagining what they might mean.",
+          "signals": [
+            "SENSITIVITY",
+            "ATTUNEMENT"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Shutting down when conflict or emotional intensity feels excessive.",
+          "signals": [
+            "RECOVERY",
+            "AUTONOMY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Becoming restless when I feel confined by expectations.",
+          "signals": [
+            "AUTONOMY",
+            "OPENNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When you feel misunderstood, what's your strongest instinct?",
+      "legacyId": 25,
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain myself more clearly and insist on being heard.",
+          "signals": [
+            "OPENNESS",
+            "REASSURANCE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Examine what I said to see whether I communicated poorly.",
+          "signals": [
+            "ATTUNEMENT",
+            "SENSITIVITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Pull away because explaining myself feels exhausting.",
+          "signals": [
+            "RECOVERY",
+            "AUTONOMY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Find someone or somewhere that understands me more naturally.",
+          "signals": [
+            "BOND",
+            "OPENNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "What do you most need from others when you're vulnerable?",
+      "legacyId": 26,
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassurance that I don't have to manage everything myself.",
+          "signals": [
+            "REASSURANCE",
+            "BOND"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Space to process without someone demanding an immediate explanation.",
+          "signals": [
+            "AUTONOMY",
+            "RECOVERY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Practical help turning an overwhelming situation into manageable pieces.",
+          "signals": [
+            "SECURITY",
+            "REASSURANCE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Genuine emotional connection without judgment or attempted solutions.",
+          "signals": [
+            "BOND",
+            "OPENNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When your brain is completely exhausted, what actually helps you recover?",
+      "legacyId": 28,
+      "options": [
+        {
+          "id": "A",
+          "text": "Silence and private space with no expectations.",
+          "signals": [
+            "RECOVERY",
+            "AUTONOMY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Movement or a straightforward physical activity.",
+          "signals": [
+            "RECOVERY",
+            "SECURITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Changing scenery and exploring something interesting.",
+          "signals": [
+            "OPENNESS",
+            "AUTONOMY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Time with familiar people who don't expect anything from me.",
+          "signals": [
+            "BOND",
+            "SECURITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When life is calm, how do you usually know you feel emotionally safe?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "I can trust someone to stay present with me.",
+          "signals": [
+            "BOND",
+            "SECURITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I have private space and can choose my own pace.",
+          "signals": [
+            "AUTONOMY",
+            "RECOVERY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I know what to expect and have a plan I can rely on.",
+          "signals": [
+            "SECURITY",
+            "ATTUNEMENT"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I can move freely without feeling boxed in.",
+          "signals": [
+            "AUTONOMY",
+            "OPENNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "What kind of closeness feels easiest to receive?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "A conversation where we can be fully honest.",
+          "signals": [
+            "OPENNESS",
+            "BOND"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Quiet companionship that asks nothing of me.",
+          "signals": [
+            "SECURITY",
+            "BOND"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Practical help and dependable follow-through.",
+          "signals": [
+            "REASSURANCE",
+            "SECURITY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Shared curiosity, humor, or a new experience.",
+          "signals": [
+            "OPENNESS",
+            "AUTONOMY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "section": 1,
+      "layer": "Emotional Self",
+      "prompt": "When a feeling is hard to name, what helps you understand it?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "Talking it through with someone who listens carefully.",
+          "signals": [
+            "OPENNESS",
+            "ATTUNEMENT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Writing, making, or sitting with the feeling in private.",
+          "signals": [
+            "SENSITIVITY",
+            "RECOVERY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Moving my body or changing my surroundings.",
+          "signals": [
+            "RECOVERY",
+            "AUTONOMY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Giving myself time to notice the pattern before speaking.",
+          "signals": [
+            "ATTUNEMENT",
+            "AUTONOMY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "In your friend group, what role do you naturally end up playing without trying?",
+      "legacyId": 5,
+      "options": [
+        {
+          "id": "A",
+          "text": "The lookout — I spot mood changes, red flags, or trouble early.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "The anchor — I maintain traditions and help everyone feel supported.",
+          "signals": [
+            "WARMTH",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "The spark — I bring unusual ideas, tangents, and spontaneous plans.",
+          "signals": [
+            "PLAYFULNESS",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "The closer — when there's a real crisis, I step in and handle it.",
+          "signals": [
+            "INITIATIVE",
+            "DIRECTNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "When plans collapse at the last minute, what do you typically do?",
+      "legacyId": 14,
+      "options": [
+        {
+          "id": "A",
+          "text": "Improvise an alternative and keep moving.",
+          "signals": [
+            "ADAPTABILITY",
+            "INITIATIVE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Pause, reconsider the variables, and choose the strongest new option.",
+          "signals": [
+            "COMPOSURE",
+            "RESERVE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Give myself time to regain my footing before changing direction.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Bring others into the problem and work out a solution together.",
+          "signals": [
+            "WARMTH",
+            "ADAPTABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "How big is your ideal social world?",
+      "legacyId": 15,
+      "options": [
+        {
+          "id": "A",
+          "text": "One or two deeply trusted people and plenty of solitude.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "A small, loyal group that consistently shows up for one another.",
+          "signals": [
+            "WARMTH",
+            "RESERVE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "An expansive circle with different friendships and communities.",
+          "signals": [
+            "VISIBILITY",
+            "PLAYFULNESS"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I'm comfortable around many people, but I need a private home base.",
+          "signals": [
+            "VISIBILITY",
+            "RESERVE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "In a new group where nobody knows you, how do you usually find your place?",
+      "legacyId": 17,
+      "options": [
+        {
+          "id": "A",
+          "text": "I observe quietly until I understand how everyone interacts.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I make conversation and find common ground.",
+          "signals": [
+            "WARMTH",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I contribute something useful or take responsibility for a task.",
+          "signals": [
+            "INITIATIVE",
+            "DIRECTNESS"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I look for the unusual people, ideas, or conversations.",
+          "signals": [
+            "PLAYFULNESS",
+            "ADAPTABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "Which kind of person drains your social energy fastest?",
+      "legacyId": 19,
+      "options": [
+        {
+          "id": "A",
+          "text": "Someone who demands constant interaction without allowing quiet.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Someone who refuses to consider any alternative to their established rules.",
+          "signals": [
+            "ADAPTABILITY",
+            "PLAYFULNESS"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Someone whose communication feels unnecessarily harsh or dismissive.",
+          "signals": [
+            "WARMTH",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Someone who repeatedly breaks commitments and expects others to fix things.",
+          "signals": [
+            "DIRECTNESS",
+            "COMPOSURE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "What do people often notice about you before they know you well?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "I am approachable and put people at ease.",
+          "signals": [
+            "WARMTH",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I am quiet and watchful.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I seem capable and ready to take charge.",
+          "signals": [
+            "DIRECTNESS",
+            "INITIATIVE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I bring unusual energy or a memorable point of view.",
+          "signals": [
+            "PLAYFULNESS",
+            "VISIBILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "In an unfamiliar room, what is your first visible move?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "I introduce myself and look for common ground.",
+          "signals": [
+            "WARMTH",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I observe the room before joining in.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I offer to help or take on a clear role.",
+          "signals": [
+            "INITIATIVE",
+            "DIRECTNESS"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I follow the most interesting conversation or possibility.",
+          "signals": [
+            "ADAPTABILITY",
+            "PLAYFULNESS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "When you disagree in a group, how do you usually show it?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "I state my view clearly and directly.",
+          "signals": [
+            "DIRECTNESS",
+            "INITIATIVE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I try to preserve connection while naming the difference.",
+          "signals": [
+            "WARMTH",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I ask questions until I understand what is underneath it.",
+          "signals": [
+            "RESERVE",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I hold back until I know the room better.",
+          "signals": [
+            "RESERVE",
+            "ADAPTABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "Which gap between how you appear and how you feel is most familiar?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "I may look confident while privately feeling uncertain.",
+          "signals": [
+            "VISIBILITY",
+            "RESERVE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "I may look reserved while feeling curious and engaged.",
+          "signals": [
+            "RESERVE",
+            "PLAYFULNESS"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "I may look warm while needing more space than people realize.",
+          "signals": [
+            "WARMTH",
+            "RESERVE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "I may look spontaneous while quietly wanting a plan.",
+          "signals": [
+            "ADAPTABILITY",
+            "COMPOSURE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "section": 2,
+      "layer": "Outward Self",
+      "prompt": "When you share an idea, what do you hope people notice first?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "Its clarity and usefulness.",
+          "signals": [
+            "DIRECTNESS",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "The energy and possibility behind it.",
+          "signals": [
+            "VISIBILITY",
+            "INITIATIVE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "How it could help people feel considered.",
+          "signals": [
+            "WARMTH",
+            "COMPOSURE"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "What makes it original or surprising.",
+          "signals": [
+            "PLAYFULNESS",
+            "ADAPTABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "Right now, what season are you answering this quiz from?",
+      "legacyId": 35,
+      "options": [
+        {
+          "id": "A",
+          "text": "Full Flight — I feel energized, engaged, and ready to pursue things.",
+          "signals": [
+            "EXPANSION",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Migration — I'm navigating changes and figuring out where to go next.",
+          "signals": [
+            "TRANSITION",
+            "EXPANSION"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Molting — I need restoration, space, and time to replenish my energy.",
+          "signals": [
+            "RESTORATION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "High Alert — I'm protecting important things while dealing with uncertainty.",
+          "signals": [
+            "STABILITY",
+            "RESTORATION"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "Which part of your life currently feels most in motion?",
+      "legacyId": 36,
+      "options": [
+        {
+          "id": "A",
+          "text": "My sense of identity and what I want for myself.",
+          "signals": [
+            "TRANSITION",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "My relationships, connections, or sense of belonging.",
+          "signals": [
+            "CONNECTION",
+            "TRANSITION"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "My work, ambitions, creative projects, or responsibilities.",
+          "signals": [
+            "EXPANSION",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "My surroundings, daily routines, or sense of home.",
+          "signals": [
+            "STABILITY",
+            "TRANSITION"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "What are you most trying to protect or preserve right now?",
+      "legacyId": 37,
+      "options": [
+        {
+          "id": "A",
+          "text": "My independence and ability to make my own decisions.",
+          "signals": [
+            "TRANSITION",
+            "EXPANSION"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "The relationships and people that matter most.",
+          "signals": [
+            "CONNECTION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "The progress I've worked hard to achieve.",
+          "signals": [
+            "EXPANSION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "My sense of stability, health, or inner peace.",
+          "signals": [
+            "RESTORATION",
+            "STABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "Which kind of growth feels most difficult to embrace right now?",
+      "legacyId": 38,
+      "options": [
+        {
+          "id": "A",
+          "text": "Releasing control and allowing things to unfold.",
+          "signals": [
+            "STABILITY",
+            "TRANSITION"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Becoming more visible and expressing myself openly.",
+          "signals": [
+            "VISIBILITY",
+            "EXPANSION"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Accepting help and letting other people share responsibility.",
+          "signals": [
+            "CONNECTION",
+            "RESTORATION"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Committing to one direction when other possibilities exist.",
+          "signals": [
+            "TRANSITION",
+            "STABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "If this chapter of your life could give you one thing in abundance, what would you choose?",
+      "legacyId": 39,
+      "options": [
+        {
+          "id": "A",
+          "text": "Stability — a dependable place to land and room to stop bracing for change.",
+          "signals": [
+            "STABILITY",
+            "RESTORATION"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Possibility — new experiences, inspiration, and unexplored paths.",
+          "signals": [
+            "EXPANSION",
+            "TRANSITION"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Connection — belonging, mutual support, and feeling understood.",
+          "signals": [
+            "CONNECTION",
+            "RESTORATION"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Momentum — the resources and confidence to turn plans into reality.",
+          "signals": [
+            "EXPANSION",
+            "VISIBILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "What would moving into your next season ideally feel like?",
+      "legacyId": 40,
+      "options": [
+        {
+          "id": "A",
+          "text": "Returning to myself after a period of uncertainty or exhaustion.",
+          "signals": [
+            "RESTORATION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Finally stepping forward into something I've been preparing for.",
+          "signals": [
+            "VISIBILITY",
+            "EXPANSION"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Creating a new home, community, or meaningful sense of belonging.",
+          "signals": [
+            "CONNECTION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Discovering a version of myself I haven't fully explored yet.",
+          "signals": [
+            "TRANSITION",
+            "EXPANSION"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "What kind of support would make this chapter more workable?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "Protected time to rest and recover.",
+          "signals": [
+            "RESTORATION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Someone to share the load or stay close.",
+          "signals": [
+            "CONNECTION",
+            "RESTORATION"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "A steadier routine and clearer next steps.",
+          "signals": [
+            "STABILITY",
+            "EXPANSION"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Room and encouragement to try something new.",
+          "signals": [
+            "EXPANSION",
+            "VISIBILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "section": 3,
+      "layer": "Seasonal Bird",
+      "prompt": "Which small step feels possible now?",
+      "legacyId": null,
+      "options": [
+        {
+          "id": "A",
+          "text": "Rest long enough to hear what I need.",
+          "signals": [
+            "RESTORATION",
+            "STABILITY"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Reach out to one person I trust.",
+          "signals": [
+            "CONNECTION",
+            "VISIBILITY"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Try one new path without committing to everything.",
+          "signals": [
+            "TRANSITION",
+            "EXPANSION"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Choose one direction and give it a modest beginning.",
+          "signals": [
+            "STABILITY",
+            "VISIBILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "section": 4,
+      "layer": "Symbolic Reflection",
+      "prompt": "Which image feels most like the way you make meaning?",
+      "legacyId": 41,
+      "options": [
+        {
+          "id": "A",
+          "text": "A map of stars — patterns, possibility, and perspective.",
+          "signals": [
+            "OBS",
+            "INT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "A hearth — belonging, warmth, and shared care.",
+          "signals": [
+            "CARE",
+            "SEC"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "A path through unknown country — movement and discovery.",
+          "signals": [
+            "EXP",
+            "IND"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "A bright stage — creation, expression, and impact.",
+          "signals": [
+            "CRE",
+            "EXPRE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "section": 4,
+      "layer": "Symbolic Reflection",
+      "prompt": "Which symbolic force most often calls you forward?",
+      "legacyId": 42,
+      "options": [
+        {
+          "id": "A",
+          "text": "Air — ideas, dialogue, and a wider view.",
+          "signals": [
+            "OBS",
+            "FLEX"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Water — feeling, intuition, and connection.",
+          "signals": [
+            "SENS",
+            "CARE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Earth — steadiness, craft, and responsibility.",
+          "signals": [
+            "SYS",
+            "SEC"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Fire — courage, transformation, and momentum.",
+          "signals": [
+            "ACT",
+            "ASSERT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "section": 4,
+      "layer": "Symbolic Reflection",
+      "prompt": "If a bird appeared at the edge of your next chapter, what would you hope it carried?",
+      "legacyId": 43,
+      "options": [
+        {
+          "id": "A",
+          "text": "A reminder to rest and listen inward.",
+          "signals": [
+            "REST",
+            "INT"
+          ]
+        },
+        {
+          "id": "B",
+          "text": "A promise of companionship and home.",
+          "signals": [
+            "SOC",
+            "CARE"
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Permission to change course and explore.",
+          "signals": [
+            "FLEX",
+            "EXP"
+          ]
+        },
+        {
+          "id": "D",
+          "text": "The nerve to be seen and act.",
+          "signals": [
+            "EXPRE",
+            "ACT"
+          ]
+        }
+      ]
+    }
+  ]
+}

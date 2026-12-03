@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';import fs from 'node:fs/promises';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');const out='artifacts/sky-quiz';await fs.mkdir(out,{recursive:true});const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});const results=[];
+try{
+ for(const viewport of [{width:360,height:640},{width:390,height:844},{width:768,height:1024},{width:1081,height:1046},{width:1440,height:1000}]){
+  const page=await browser.newPage({viewport}),errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('http://127.0.0.1:5173/');await page.getByRole('button',{name:/Your Nest/}).first().click();const card=page.locator('.sky-quiz-card');await card.waitFor();await card.scrollIntoViewIfNeeded();
+  assert.equal(await card.locator('.sky-quiz-flyer').count(),3);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await card.screenshot({path:`${out}/card-${viewport.width}.png`});
+  const first=await card.locator('.flyer-1').evaluate(el=>getComputedStyle(el).transform);await page.waitForTimeout(250);assert.notEqual(await card.locator('.flyer-1').evaluate(el=>getComputedStyle(el).transform),first);
+  await card.getByRole('button',{name:'Pause sky animation',exact:true}).click();await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));const paused=await card.locator('.flyer-1').evaluate(el=>getComputedStyle(el).transform);await page.waitForTimeout(200);assert.equal(await card.locator('.flyer-1').evaluate(el=>getComputedStyle(el).transform),paused);assert.equal(await card.getByRole('button',{name:'Play sky animation',exact:true}).getAttribute('aria-pressed'),'true');
+  await card.getByRole('button',{name:'Play sky animation',exact:true}).focus();await page.keyboard.press('Enter');assert.equal(await card.getByRole('button',{name:'Pause sky animation',exact:true}).getAttribute('aria-pressed'),'false');
+  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await card.locator('.flyer-1').evaluate(el=>getComputedStyle(el).animationName),'none');assert.equal(await card.getByRole('button',{name:'Pause sky animation',exact:true}).count(),0);await card.screenshot({path:`${out}/reduced-${viewport.width}.png`});
+  await card.getByRole('button',{name:'Find my birds',exact:true}).focus();await page.keyboard.press('Enter');await page.locator('.avian-role-row').waitFor();assert.deepEqual(errors,[]);results.push(`PASS ${viewport.width}×${viewport.height}: three original birds, animated sky, pause/resume and keyboard control, reduced-motion still scene, quiz entry, no overflow/runtime errors.`);console.log(results.at(-1));await page.close();
+ }
+ await fs.writeFile(out+'/results.txt',results.join('\n')+'\n');
+}finally{await browser.close();}

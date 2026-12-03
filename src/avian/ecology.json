@@ -1,0 +1,212 @@
+{
+  "American Crow": {
+    "fact": "An adaptable omnivore that often forages on the ground and lives in family groups.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/American_Crow/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Blue Jay": {
+    "fact": "A woodland corvid that carries and caches acorns, helping disperse oak seeds.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Blue_Jay/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Common Raven": {
+    "fact": "A large corvid that eats varied foods and uses aerial displays and calls to communicate.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Common_Raven/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Black-capped Chickadee": {
+    "fact": "A small woodland bird that hides seeds for later retrieval.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Black-capped_Chickadee/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Tufted Titmouse": {
+    "fact": "A woodland songbird that takes seeds from feeders and often stores them.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Tufted_Titmouse/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Northern Cardinal": {
+    "fact": "A year-round songbird whose males sing to defend territories and attract mates.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Northern_Cardinal/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "American Robin": {
+    "fact": "A thrush that searches lawns for earthworms and also eats fruit.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/American_Robin/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Mourning Dove": {
+    "fact": "A seed-eating dove often seen foraging on the ground.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Mourning_Dove/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Rock Pigeon": {
+    "fact": "A highly adaptable dove that commonly lives and nests around buildings.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Rock_Pigeon/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Common Starling": {
+    "fact": "A social, adaptable songbird that often gathers in large flocks.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/European_Starling/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Yellow-rumped Warbler": {
+    "fact": "A migratory warbler able to digest waxy berries, including bayberry.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Yellow-rumped_Warbler/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "House Wren": {
+    "fact": "A small songbird that nests in cavities and sings a loud, bubbling song.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/House_Wren/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Northern Mockingbird": {
+    "fact": "A songbird known for repeating and varying learned sounds.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Northern_Mockingbird/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "American Goldfinch": {
+    "fact": "A seed specialist that often nests later in summer when thistles are available.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/American_Goldfinch/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Ruby-throated Hummingbird": {
+    "fact": "A tiny nectar-feeding bird that also catches insects and can hover.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Downy Woodpecker": {
+    "fact": "A small woodpecker that forages on slender branches and weed stalks.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Downy_Woodpecker/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Northern Flicker": {
+    "fact": "A woodpecker that often feeds on ants on the ground.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Northern_Flicker/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Acorn Woodpecker": {
+    "fact": "A social woodpecker that stores acorns in communal granary trees.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Canada Goose": {
+    "fact": "A grazing waterfowl that migrates in family groups and pairs for multiple seasons.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Canada_Goose/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Mallard": {
+    "fact": "A dabbling duck that feeds at the water surface and in shallow water.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Mallard/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Great Blue Heron": {
+    "fact": "A large wading bird that often stands or walks slowly while hunting fish in shallow water.",
+    "activity": "variable",
+    "source": "https://www.allaboutbirds.org/guide/Great_Blue_Heron/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Black-crowned Night Heron": {
+    "fact": "A stocky heron most active at night or dusk while foraging in wetlands.",
+    "activity": "night",
+    "source": "https://www.allaboutbirds.org/guide/Black-crowned_Night-Heron/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Great Horned Owl": {
+    "fact": "A powerful owl that usually hunts at night and takes a wide variety of prey.",
+    "activity": "night",
+    "source": "https://www.allaboutbirds.org/guide/Great_Horned_Owl/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Barred Owl": {
+    "fact": "A forest owl that hunts mainly at night but may also be active by day.",
+    "activity": "variable",
+    "source": "https://www.allaboutbirds.org/guide/Barred_Owl/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Common Nighthawk": {
+    "fact": "An aerial insect eater active especially at dawn and dusk; despite its name, it is not strictly nocturnal.",
+    "activity": "dawn-dusk",
+    "source": "https://www.allaboutbirds.org/guide/Common_Nighthawk/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Red-tailed Hawk": {
+    "fact": "A widespread raptor often seen soaring or watching from a perch for prey.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Red-tailed_Hawk/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Peregrine Falcon": {
+    "fact": "A falcon that catches birds in flight, often using high-speed dives.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Peregrine_Falcon/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Bald Eagle": {
+    "fact": "A fish-eating raptor that also scavenges and builds large stick nests.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Bald_Eagle/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Osprey": {
+    "fact": "A fish specialist that dives feet first into water to catch prey.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Osprey/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Belted Kingfisher": {
+    "fact": "A waterside bird that watches from perches and dives for fish.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Belted_Kingfisher/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Tree Swallow": {
+    "fact": "An aerial insect eater that nests in tree cavities or nest boxes.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Tree_Swallow/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Barn Swallow": {
+    "fact": "An aerial insect eater that builds mud nests under sheltered structures.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Barn_Swallow/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Eastern Bluebird": {
+    "fact": "A cavity-nesting thrush that hunts insects from low perches.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Eastern_Bluebird/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Sandhill Crane": {
+    "fact": "A long-legged crane that forages in open habitats and performs elaborate pair dances.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Sandhill_Crane/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  },
+  "Wild Turkey": {
+    "fact": "A large ground-dwelling bird that roosts in trees at night.",
+    "activity": "day",
+    "source": "https://www.allaboutbirds.org/guide/Wild_Turkey/overview",
+    "sourceLabel": "Cornell Lab · All About Birds"
+  }
+}

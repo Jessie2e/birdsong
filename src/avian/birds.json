@@ -1,0 +1,2926 @@
+{
+  "version": 3,
+  "provenance": "Provisional symbolic profiles derived from the v2 foundation and curated for four distinct layers; not empirical measurements.",
+  "dimensions": {
+    "essential": [
+      "SOC",
+      "IND",
+      "DEL",
+      "ACT",
+      "FLEX",
+      "EXP",
+      "CRE",
+      "SYS",
+      "EXPRE",
+      "OBS",
+      "ASSERT",
+      "SENS",
+      "CARE",
+      "ACH",
+      "SEC",
+      "INT",
+      "VIG",
+      "REST"
+    ],
+    "emotional": [
+      "BOND",
+      "AUTONOMY",
+      "SENSITIVITY",
+      "SECURITY",
+      "OPENNESS",
+      "REASSURANCE",
+      "ATTUNEMENT",
+      "RECOVERY"
+    ],
+    "outward": [
+      "WARMTH",
+      "VISIBILITY",
+      "DIRECTNESS",
+      "ADAPTABILITY",
+      "RESERVE",
+      "INITIATIVE",
+      "PLAYFULNESS",
+      "COMPOSURE"
+    ],
+    "seasonal": [
+      "TRANSITION",
+      "RESTORATION",
+      "CONNECTION",
+      "EXPANSION",
+      "STABILITY",
+      "VISIBILITY"
+    ]
+  },
+  "birds": [
+    {
+      "id": "american-crow",
+      "name": "American Crow",
+      "scientific": "Corvus brachyrhynchos",
+      "meaning": "The resourceful pattern finder who learns from change.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 2,
+          "EXP": 0,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 4,
+          "ASSERT": 2,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 3,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 3,
+          "SENSITIVITY": 0,
+          "SECURITY": 0,
+          "OPENNESS": 2,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 2,
+          "STABILITY": 0,
+          "VISIBILITY": 3
+        }
+      },
+      "signature": {
+        "essential": [
+          "OBS",
+          "INT",
+          "FLEX",
+          "CRE",
+          "ASSERT"
+        ],
+        "emotional": [
+          "BOND",
+          "AUTONOMY",
+          "ATTUNEMENT",
+          "OPENNESS"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "DIRECTNESS",
+          "ADAPTABILITY",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "VISIBILITY",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "blue-jay",
+      "name": "Blue Jay",
+      "scientific": "Cyanocitta cristata",
+      "meaning": "The vivid protector who makes a presence felt.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 4,
+          "OBS": 0,
+          "ASSERT": 3,
+          "SENS": 0,
+          "CARE": 2,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 2,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 2,
+          "SECURITY": 3,
+          "OPENNESS": 2,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 3,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 0,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 3,
+          "EXPANSION": 0,
+          "STABILITY": 2,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "EXPRE",
+          "ASSERT",
+          "CARE",
+          "VIG",
+          "CRE"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "SENSITIVITY",
+          "OPENNESS"
+        ],
+        "outward": [
+          "WARMTH",
+          "VISIBILITY",
+          "DIRECTNESS",
+          "INITIATIVE"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "CONNECTION",
+          "STABILITY"
+        ]
+      }
+    },
+    {
+      "id": "common-raven",
+      "name": "Common Raven",
+      "scientific": "Corvus corax",
+      "meaning": "The private thinker who sees the larger pattern.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 2,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 4,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 3,
+          "SECURITY": 0,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 2,
+          "RESERVE": 4,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 3
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 3,
+          "CONNECTION": 0,
+          "EXPANSION": 0,
+          "STABILITY": 0,
+          "VISIBILITY": 2
+        }
+      },
+      "signature": {
+        "essential": [
+          "INT",
+          "OBS",
+          "IND",
+          "CRE",
+          "DEL"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SENSITIVITY",
+          "ATTUNEMENT",
+          "RECOVERY"
+        ],
+        "outward": [
+          "RESERVE",
+          "COMPOSURE",
+          "DIRECTNESS",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "RESTORATION",
+          "VISIBILITY"
+        ]
+      }
+    },
+    {
+      "id": "black-capped-chickadee",
+      "name": "Black-capped Chickadee",
+      "scientific": "Poecile atricapillus",
+      "meaning": "The small, brave connector who stays curious.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 2,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 2,
+          "CARE": 3,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 0,
+          "OPENNESS": 3,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 3,
+          "CONNECTION": 4,
+          "EXPANSION": 2,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "CARE",
+          "FLEX",
+          "SENS",
+          "ACT"
+        ],
+        "emotional": [
+          "BOND",
+          "OPENNESS",
+          "REASSURANCE",
+          "RECOVERY"
+        ],
+        "outward": [
+          "WARMTH",
+          "PLAYFULNESS",
+          "ADAPTABILITY",
+          "INITIATIVE"
+        ],
+        "seasonal": [
+          "CONNECTION",
+          "RESTORATION",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "tufted-titmouse",
+      "name": "Tufted Titmouse",
+      "scientific": "Baeolophus bicolor",
+      "meaning": "The watchful companion who makes community feel safe.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 2,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 2,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 3,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 3,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 2,
+          "CONNECTION": 4,
+          "EXPANSION": 0,
+          "STABILITY": 3,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "CARE",
+          "OBS",
+          "SEC",
+          "FLEX"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "REASSURANCE",
+          "ATTUNEMENT"
+        ],
+        "outward": [
+          "WARMTH",
+          "RESERVE",
+          "COMPOSURE",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "CONNECTION",
+          "STABILITY",
+          "RESTORATION"
+        ]
+      }
+    },
+    {
+      "id": "northern-cardinal",
+      "name": "Northern Cardinal",
+      "scientific": "Cardinalis cardinalis",
+      "meaning": "The loyal presence who leads with warmth and conviction.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 4,
+          "OBS": 0,
+          "ASSERT": 3,
+          "SENS": 0,
+          "CARE": 2,
+          "ACH": 2,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 2,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 2,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 3,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 0,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 2,
+          "EXPANSION": 0,
+          "STABILITY": 3,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "EXPRE",
+          "ASSERT",
+          "CARE",
+          "SEC",
+          "ACH"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "OPENNESS",
+          "AUTONOMY"
+        ],
+        "outward": [
+          "WARMTH",
+          "VISIBILITY",
+          "DIRECTNESS",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "STABILITY",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "american-robin",
+      "name": "American Robin",
+      "scientific": "Turdus migratorius",
+      "meaning": "The renewing steady heart who makes beginnings possible.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 3,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 2,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 2,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 0,
+          "RESERVE": 0,
+          "INITIATIVE": 3,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 2,
+          "CONNECTION": 4,
+          "EXPANSION": 3,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "CARE",
+          "ACT",
+          "REST",
+          "SEC"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "RECOVERY",
+          "OPENNESS"
+        ],
+        "outward": [
+          "WARMTH",
+          "INITIATIVE",
+          "VISIBILITY",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "CONNECTION",
+          "EXPANSION",
+          "RESTORATION"
+        ]
+      }
+    },
+    {
+      "id": "mourning-dove",
+      "name": "Mourning Dove",
+      "scientific": "Zenaida macroura",
+      "meaning": "The gentle peacemaker who restores calm.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 4,
+          "CARE": 3,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 2,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 3,
+          "SECURITY": 2,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 3,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 4,
+          "CONNECTION": 3,
+          "EXPANSION": 0,
+          "STABILITY": 2,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SENS",
+          "CARE",
+          "REST",
+          "SEC",
+          "INT"
+        ],
+        "emotional": [
+          "BOND",
+          "SENSITIVITY",
+          "RECOVERY",
+          "SECURITY"
+        ],
+        "outward": [
+          "WARMTH",
+          "RESERVE",
+          "COMPOSURE",
+          "DIRECTNESS"
+        ],
+        "seasonal": [
+          "RESTORATION",
+          "CONNECTION",
+          "STABILITY"
+        ]
+      }
+    },
+    {
+      "id": "rock-pigeon",
+      "name": "Rock Pigeon",
+      "scientific": "Columba livia",
+      "meaning": "The adaptable neighbor who finds a way home.",
+      "profiles": {
+        "essential": {
+          "SOC": 3,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 4,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 2,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 2,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 3,
+          "RESERVE": 0,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 2,
+          "CONNECTION": 3,
+          "EXPANSION": 0,
+          "STABILITY": 4,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "FLEX",
+          "SOC",
+          "SEC",
+          "CARE",
+          "REST"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "RECOVERY",
+          "AUTONOMY"
+        ],
+        "outward": [
+          "WARMTH",
+          "ADAPTABILITY",
+          "COMPOSURE",
+          "INITIATIVE"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "CONNECTION",
+          "RESTORATION"
+        ]
+      }
+    },
+    {
+      "id": "common-starling",
+      "name": "Common Starling",
+      "scientific": "Sturnus vulgaris",
+      "meaning": "The expressive improviser who thrives in a flock.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 3,
+          "EXP": 0,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 2,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 2,
+          "SECURITY": 0,
+          "OPENNESS": 3,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 2,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 3,
+          "RESTORATION": 0,
+          "CONNECTION": 2,
+          "EXPANSION": 0,
+          "STABILITY": 0,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "FLEX",
+          "EXPRE",
+          "CRE",
+          "ACT"
+        ],
+        "emotional": [
+          "BOND",
+          "OPENNESS",
+          "SENSITIVITY",
+          "REASSURANCE"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "PLAYFULNESS",
+          "ADAPTABILITY",
+          "WARMTH"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "TRANSITION",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "yellow-rumped-warbler",
+      "name": "Yellow-rumped Warbler",
+      "scientific": "Setophaga coronata",
+      "meaning": "The agile traveler who meets shifting conditions.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 4,
+          "EXP": 3,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 2,
+          "ASSERT": 0,
+          "SENS": 2,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 2,
+          "SECURITY": 0,
+          "OPENNESS": 3,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 4,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 2,
+          "CONNECTION": 0,
+          "EXPANSION": 3,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "FLEX",
+          "EXP",
+          "ACT",
+          "OBS",
+          "SENS"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "OPENNESS",
+          "RECOVERY",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "RESERVE",
+          "PLAYFULNESS",
+          "ADAPTABILITY",
+          "INITIATIVE"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "EXPANSION",
+          "RESTORATION"
+        ]
+      }
+    },
+    {
+      "id": "house-wren",
+      "name": "House Wren",
+      "scientific": "Troglodytes aedon",
+      "meaning": "The spirited maker who fills a space with life.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 0,
+          "ACT": 3,
+          "FLEX": 2,
+          "EXP": 0,
+          "CRE": 4,
+          "SYS": 0,
+          "EXPRE": 2,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 3,
+          "SENSITIVITY": 2,
+          "SECURITY": 0,
+          "OPENNESS": 4,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 0,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 2,
+          "EXPANSION": 4,
+          "STABILITY": 0,
+          "VISIBILITY": 3
+        }
+      },
+      "signature": {
+        "essential": [
+          "CRE",
+          "ACT",
+          "EXPRE",
+          "FLEX",
+          "IND"
+        ],
+        "emotional": [
+          "OPENNESS",
+          "AUTONOMY",
+          "SENSITIVITY",
+          "ATTUNEMENT"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "PLAYFULNESS",
+          "INITIATIVE",
+          "DIRECTNESS"
+        ],
+        "seasonal": [
+          "EXPANSION",
+          "VISIBILITY",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "northern-mockingbird",
+      "name": "Northern Mockingbird",
+      "scientific": "Mimus polyglottos",
+      "meaning": "The inventive voice who turns observation into expression.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 4,
+          "SYS": 0,
+          "EXPRE": 3,
+          "OBS": 2,
+          "ASSERT": 2,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 2,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 0,
+          "OPENNESS": 3,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 3,
+          "STABILITY": 0,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "CRE",
+          "EXPRE",
+          "OBS",
+          "ACH",
+          "ASSERT"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "OPENNESS",
+          "ATTUNEMENT",
+          "REASSURANCE"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "PLAYFULNESS",
+          "DIRECTNESS",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "EXPANSION",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "american-goldfinch",
+      "name": "American Goldfinch",
+      "scientific": "Spinus tristis",
+      "meaning": "The lighthearted explorer who trusts a changing season.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 3,
+          "EXP": 2,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 2,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 2,
+          "AUTONOMY": 2,
+          "SENSITIVITY": 0,
+          "SECURITY": 0,
+          "OPENNESS": 4,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 3
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 3,
+          "CONNECTION": 2,
+          "EXPANSION": 4,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "FLEX",
+          "EXP",
+          "REST",
+          "SENS"
+        ],
+        "emotional": [
+          "OPENNESS",
+          "RECOVERY",
+          "BOND",
+          "AUTONOMY"
+        ],
+        "outward": [
+          "WARMTH",
+          "PLAYFULNESS",
+          "ADAPTABILITY",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "EXPANSION",
+          "RESTORATION",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "ruby-throated-hummingbird",
+      "name": "Ruby-throated Hummingbird",
+      "scientific": "Archilochus colubris",
+      "meaning": "The focused spark who acts with surprising intensity.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 0,
+          "ACT": 4,
+          "FLEX": 0,
+          "EXP": 3,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 2,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 3,
+          "SECURITY": 0,
+          "OPENNESS": 2,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 2,
+          "INITIATIVE": 3,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 4,
+          "STABILITY": 0,
+          "VISIBILITY": 3
+        }
+      },
+      "signature": {
+        "essential": [
+          "ACT",
+          "EXP",
+          "IND",
+          "CRE",
+          "ACH"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SENSITIVITY",
+          "RECOVERY",
+          "OPENNESS"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "INITIATIVE",
+          "DIRECTNESS",
+          "RESERVE"
+        ],
+        "seasonal": [
+          "EXPANSION",
+          "VISIBILITY",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "downy-woodpecker",
+      "name": "Downy Woodpecker",
+      "scientific": "Dryobates pubescens",
+      "meaning": "The patient craftsperson who makes steady progress.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 4,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 2,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 2,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 4,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 3
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 2,
+          "CONNECTION": 0,
+          "EXPANSION": 3,
+          "STABILITY": 4,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "DEL",
+          "OBS",
+          "ACH",
+          "SYS",
+          "IND"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SECURITY",
+          "ATTUNEMENT",
+          "RECOVERY"
+        ],
+        "outward": [
+          "RESERVE",
+          "COMPOSURE",
+          "INITIATIVE",
+          "DIRECTNESS"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "EXPANSION",
+          "RESTORATION"
+        ]
+      }
+    },
+    {
+      "id": "northern-flicker",
+      "name": "Northern Flicker",
+      "scientific": "Colaptes auratus",
+      "meaning": "The curious groundbreaker who changes perspective.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 3,
+          "EXP": 4,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 2,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 0,
+          "OPENNESS": 3,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 3,
+          "RESERVE": 2,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 4,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 3,
+          "CONNECTION": 0,
+          "EXPANSION": 2,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "EXP",
+          "FLEX",
+          "CRE",
+          "OBS",
+          "ACT"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "OPENNESS",
+          "RECOVERY",
+          "ATTUNEMENT"
+        ],
+        "outward": [
+          "PLAYFULNESS",
+          "ADAPTABILITY",
+          "RESERVE",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "RESTORATION",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "acorn-woodpecker",
+      "name": "Acorn Woodpecker",
+      "scientific": "Melanerpes formicivorus",
+      "meaning": "The communal builder who prepares for the future.",
+      "profiles": {
+        "essential": {
+          "SOC": 2,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 4,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 3,
+          "ACH": 2,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 2,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 0,
+          "RESERVE": 0,
+          "INITIATIVE": 3,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 3,
+          "EXPANSION": 2,
+          "STABILITY": 4,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SYS",
+          "CARE",
+          "SOC",
+          "ACH",
+          "SEC"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "REASSURANCE",
+          "OPENNESS"
+        ],
+        "outward": [
+          "WARMTH",
+          "INITIATIVE",
+          "DIRECTNESS",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "CONNECTION",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "canada-goose",
+      "name": "Canada Goose",
+      "scientific": "Branta canadensis",
+      "meaning": "The devoted navigator who guards the flock.",
+      "profiles": {
+        "essential": {
+          "SOC": 2,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 2,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 3,
+          "SENS": 0,
+          "CARE": 4,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 2,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 0,
+          "CONNECTION": 4,
+          "EXPANSION": 0,
+          "STABILITY": 3,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "CARE",
+          "ASSERT",
+          "SYS",
+          "SOC",
+          "SEC"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "REASSURANCE",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "WARMTH",
+          "DIRECTNESS",
+          "INITIATIVE",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "CONNECTION",
+          "STABILITY",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "mallard",
+      "name": "Mallard",
+      "scientific": "Anas platyrhynchos",
+      "meaning": "The easygoing adapter who moves between worlds.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 4,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 3,
+          "CARE": 2,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 3,
+          "SENSITIVITY": 2,
+          "SECURITY": 0,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 3,
+          "RESERVE": 2,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 2,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 0,
+          "CONNECTION": 3,
+          "EXPANSION": 0,
+          "STABILITY": 2,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "FLEX",
+          "SENS",
+          "REST",
+          "CARE",
+          "SEC"
+        ],
+        "emotional": [
+          "BOND",
+          "AUTONOMY",
+          "RECOVERY",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "WARMTH",
+          "ADAPTABILITY",
+          "PLAYFULNESS",
+          "RESERVE"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "CONNECTION",
+          "STABILITY"
+        ]
+      }
+    },
+    {
+      "id": "great-blue-heron",
+      "name": "Great Blue Heron",
+      "scientific": "Ardea herodias",
+      "meaning": "The composed observer who waits for the right moment.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 4,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 2,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 2,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 3,
+          "RESERVE": 4,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 4,
+          "CONNECTION": 0,
+          "EXPANSION": 0,
+          "STABILITY": 3,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "DEL",
+          "OBS",
+          "IND",
+          "INT",
+          "REST"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SECURITY",
+          "RECOVERY",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "RESERVE",
+          "ADAPTABILITY",
+          "COMPOSURE",
+          "DIRECTNESS"
+        ],
+        "seasonal": [
+          "RESTORATION",
+          "STABILITY",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "black-crowned-night-heron",
+      "name": "Black-crowned Night Heron",
+      "scientific": "Nycticorax nycticorax",
+      "meaning": "The quiet sentinel who is at home with uncertainty.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 2,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 4,
+          "VIG": 2,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 2,
+          "SECURITY": 2,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 3,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 2,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 4,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 3
+        },
+        "seasonal": {
+          "TRANSITION": 3,
+          "RESTORATION": 4,
+          "CONNECTION": 0,
+          "EXPANSION": 0,
+          "STABILITY": 2,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "INT",
+          "OBS",
+          "DEL",
+          "SEC",
+          "VIG"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "ATTUNEMENT",
+          "SECURITY",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "RESERVE",
+          "COMPOSURE",
+          "VISIBILITY",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "RESTORATION",
+          "TRANSITION",
+          "STABILITY"
+        ]
+      }
+    },
+    {
+      "id": "great-horned-owl",
+      "name": "Great Horned Owl",
+      "scientific": "Bubo virginianus",
+      "meaning": "The discerning guardian who sees in the dark.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 2,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 4,
+          "VIG": 2,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 2,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 0,
+          "RESERVE": 4,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 4,
+          "CONNECTION": 0,
+          "EXPANSION": 0,
+          "STABILITY": 0,
+          "VISIBILITY": 3
+        }
+      },
+      "signature": {
+        "essential": [
+          "INT",
+          "OBS",
+          "ASSERT",
+          "VIG",
+          "IND"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SECURITY",
+          "REASSURANCE",
+          "ATTUNEMENT"
+        ],
+        "outward": [
+          "RESERVE",
+          "DIRECTNESS",
+          "COMPOSURE",
+          "VISIBILITY"
+        ],
+        "seasonal": [
+          "RESTORATION",
+          "VISIBILITY",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "barred-owl",
+      "name": "Barred Owl",
+      "scientific": "Strix varia",
+      "meaning": "The intuitive witness who listens deeply.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 2,
+          "ASSERT": 0,
+          "SENS": 3,
+          "CARE": 2,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 4,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 2,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 4,
+          "SECURITY": 0,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 3,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 3,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 2,
+          "RESERVE": 4,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 4,
+          "CONNECTION": 3,
+          "EXPANSION": 0,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "INT",
+          "SENS",
+          "OBS",
+          "CARE",
+          "REST"
+        ],
+        "emotional": [
+          "SENSITIVITY",
+          "ATTUNEMENT",
+          "BOND",
+          "RECOVERY"
+        ],
+        "outward": [
+          "RESERVE",
+          "WARMTH",
+          "DIRECTNESS",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "RESTORATION",
+          "CONNECTION",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "common-nighthawk",
+      "name": "Common Nighthawk",
+      "scientific": "Chordeiles minor",
+      "meaning": "The dusk wanderer who follows an unusual route.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 4,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 2,
+          "EXP": 3,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 2,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 3,
+          "SECURITY": 0,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 2,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 4,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 3,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 3,
+          "STABILITY": 0,
+          "VISIBILITY": 2
+        }
+      },
+      "signature": {
+        "essential": [
+          "IND",
+          "EXP",
+          "OBS",
+          "FLEX",
+          "CRE"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SENSITIVITY",
+          "ATTUNEMENT",
+          "REASSURANCE"
+        ],
+        "outward": [
+          "RESERVE",
+          "PLAYFULNESS",
+          "ADAPTABILITY",
+          "VISIBILITY"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "EXPANSION",
+          "VISIBILITY"
+        ]
+      }
+    },
+    {
+      "id": "red-tailed-hawk",
+      "name": "Red-tailed Hawk",
+      "scientific": "Buteo jamaicensis",
+      "meaning": "The clear sighted actor who commits when ready.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 4,
+          "ASSERT": 3,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 2,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 2,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 0,
+          "RESERVE": 0,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 3,
+          "STABILITY": 2,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "OBS",
+          "ASSERT",
+          "ACT",
+          "IND",
+          "ACH"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SECURITY",
+          "OPENNESS",
+          "ATTUNEMENT"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "DIRECTNESS",
+          "INITIATIVE",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "EXPANSION",
+          "STABILITY"
+        ]
+      }
+    },
+    {
+      "id": "peregrine-falcon",
+      "name": "Peregrine Falcon",
+      "scientific": "Falco peregrinus",
+      "meaning": "The precise pursuer who moves with purpose.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 2,
+          "ACT": 4,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 2,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 3,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 4,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 2,
+          "EXPANSION": 3,
+          "STABILITY": 0,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "ACT",
+          "ACH",
+          "IND",
+          "DEL",
+          "ASSERT"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "SECURITY",
+          "REASSURANCE",
+          "RECOVERY"
+        ],
+        "outward": [
+          "INITIATIVE",
+          "DIRECTNESS",
+          "COMPOSURE",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "EXPANSION",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "bald-eagle",
+      "name": "Bald Eagle",
+      "scientific": "Haliaeetus leucocephalus",
+      "meaning": "The far seeing leader who protects what matters.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 3,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 2,
+          "ASSERT": 4,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 2,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 3,
+          "AUTONOMY": 2,
+          "SENSITIVITY": 0,
+          "SECURITY": 4,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 0,
+          "RESERVE": 2,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 2,
+          "STABILITY": 4,
+          "VISIBILITY": 3
+        }
+      },
+      "signature": {
+        "essential": [
+          "ASSERT",
+          "IND",
+          "OBS",
+          "SEC",
+          "ACH"
+        ],
+        "emotional": [
+          "SECURITY",
+          "BOND",
+          "AUTONOMY",
+          "REASSURANCE"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "DIRECTNESS",
+          "INITIATIVE",
+          "RESERVE"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "VISIBILITY",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "osprey",
+      "name": "Osprey",
+      "scientific": "Pandion haliaetus",
+      "meaning": "The focused seeker who can redirect midflight.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 0,
+          "ACT": 4,
+          "FLEX": 2,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 2,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 0,
+          "SECURITY": 2,
+          "OPENNESS": 3,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 2,
+          "ADAPTABILITY": 3,
+          "RESERVE": 2,
+          "INITIATIVE": 4,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 3,
+          "RESTORATION": 0,
+          "CONNECTION": 2,
+          "EXPANSION": 4,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "ACT",
+          "OBS",
+          "IND",
+          "ACH",
+          "FLEX"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "OPENNESS",
+          "SECURITY",
+          "RECOVERY"
+        ],
+        "outward": [
+          "INITIATIVE",
+          "ADAPTABILITY",
+          "RESERVE",
+          "DIRECTNESS"
+        ],
+        "seasonal": [
+          "EXPANSION",
+          "TRANSITION",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "belted-kingfisher",
+      "name": "Belted Kingfisher",
+      "scientific": "Megaceryle alcyon",
+      "meaning": "The bold watcher who claims an opening.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 2,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 0,
+          "EXP": 2,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 3,
+          "ASSERT": 4,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 0,
+          "AUTONOMY": 4,
+          "SENSITIVITY": 2,
+          "SECURITY": 2,
+          "OPENNESS": 3,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 0,
+          "VISIBILITY": 4,
+          "DIRECTNESS": 3,
+          "ADAPTABILITY": 0,
+          "RESERVE": 2,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 2,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 3,
+          "RESTORATION": 0,
+          "CONNECTION": 0,
+          "EXPANSION": 2,
+          "STABILITY": 0,
+          "VISIBILITY": 4
+        }
+      },
+      "signature": {
+        "essential": [
+          "ASSERT",
+          "OBS",
+          "ACT",
+          "IND",
+          "EXP"
+        ],
+        "emotional": [
+          "AUTONOMY",
+          "OPENNESS",
+          "SECURITY",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "VISIBILITY",
+          "DIRECTNESS",
+          "PLAYFULNESS",
+          "RESERVE"
+        ],
+        "seasonal": [
+          "VISIBILITY",
+          "TRANSITION",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "tree-swallow",
+      "name": "Tree Swallow",
+      "scientific": "Tachycineta bicolor",
+      "meaning": "The social mover who welcomes open air.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 2,
+          "FLEX": 2,
+          "EXP": 3,
+          "CRE": 2,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 0,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 0,
+          "OPENNESS": 3,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 3,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 0,
+          "RESERVE": 2,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 2,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 4,
+          "RESTORATION": 0,
+          "CONNECTION": 3,
+          "EXPANSION": 2,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "EXP",
+          "FLEX",
+          "ACT",
+          "CRE"
+        ],
+        "emotional": [
+          "BOND",
+          "OPENNESS",
+          "RECOVERY",
+          "ATTUNEMENT"
+        ],
+        "outward": [
+          "WARMTH",
+          "VISIBILITY",
+          "PLAYFULNESS",
+          "RESERVE"
+        ],
+        "seasonal": [
+          "TRANSITION",
+          "CONNECTION",
+          "EXPANSION"
+        ]
+      }
+    },
+    {
+      "id": "barn-swallow",
+      "name": "Barn Swallow",
+      "scientific": "Hirundo rustica",
+      "meaning": "The graceful companion who travels and returns.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 3,
+          "FLEX": 2,
+          "EXP": 2,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 2,
+          "ACH": 0,
+          "SEC": 0,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 2,
+          "OPENNESS": 3,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 3,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 0,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 0,
+          "CONNECTION": 4,
+          "EXPANSION": 3,
+          "STABILITY": 0,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "ACT",
+          "CARE",
+          "EXP",
+          "FLEX"
+        ],
+        "emotional": [
+          "BOND",
+          "OPENNESS",
+          "RECOVERY",
+          "SECURITY"
+        ],
+        "outward": [
+          "WARMTH",
+          "VISIBILITY",
+          "ADAPTABILITY",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "CONNECTION",
+          "EXPANSION",
+          "TRANSITION"
+        ]
+      }
+    },
+    {
+      "id": "eastern-bluebird",
+      "name": "Eastern Bluebird",
+      "scientific": "Sialia sialis",
+      "meaning": "The hopeful homekeeper who carries a quiet warmth.",
+      "profiles": {
+        "essential": {
+          "SOC": 2,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 0,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 2,
+          "CARE": 4,
+          "ACH": 0,
+          "SEC": 3,
+          "INT": 0,
+          "VIG": 0,
+          "REST": 2
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 2,
+          "ATTUNEMENT": 0,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 2,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 0,
+          "RESERVE": 3,
+          "INITIATIVE": 0,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 2
+        },
+        "seasonal": {
+          "TRANSITION": 0,
+          "RESTORATION": 3,
+          "CONNECTION": 2,
+          "EXPANSION": 0,
+          "STABILITY": 4,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "CARE",
+          "SEC",
+          "SOC",
+          "REST",
+          "SENS"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "RECOVERY",
+          "REASSURANCE"
+        ],
+        "outward": [
+          "WARMTH",
+          "RESERVE",
+          "VISIBILITY",
+          "COMPOSURE"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "RESTORATION",
+          "CONNECTION"
+        ]
+      }
+    },
+    {
+      "id": "sandhill-crane",
+      "name": "Sandhill Crane",
+      "scientific": "Antigone canadensis",
+      "meaning": "The devoted traveler who remembers the long view.",
+      "profiles": {
+        "essential": {
+          "SOC": 0,
+          "IND": 0,
+          "DEL": 2,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 3,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 4,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 2,
+          "VIG": 0,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 0,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 2
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 0,
+          "RESERVE": 2,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 3
+        },
+        "seasonal": {
+          "TRANSITION": 3,
+          "RESTORATION": 2,
+          "CONNECTION": 0,
+          "EXPANSION": 0,
+          "STABILITY": 4,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "CARE",
+          "SYS",
+          "DEL",
+          "INT",
+          "SEC"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "ATTUNEMENT",
+          "RECOVERY"
+        ],
+        "outward": [
+          "WARMTH",
+          "COMPOSURE",
+          "RESERVE",
+          "INITIATIVE"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "TRANSITION",
+          "RESTORATION"
+        ]
+      }
+    },
+    {
+      "id": "wild-turkey",
+      "name": "Wild Turkey",
+      "scientific": "Meleagris gallopavo",
+      "meaning": "The grounded group watcher who knows the terrain.",
+      "profiles": {
+        "essential": {
+          "SOC": 4,
+          "IND": 0,
+          "DEL": 0,
+          "ACT": 0,
+          "FLEX": 0,
+          "EXP": 0,
+          "CRE": 0,
+          "SYS": 3,
+          "EXPRE": 0,
+          "OBS": 0,
+          "ASSERT": 0,
+          "SENS": 0,
+          "CARE": 2,
+          "ACH": 0,
+          "SEC": 2,
+          "INT": 0,
+          "VIG": 2,
+          "REST": 0
+        },
+        "emotional": {
+          "BOND": 4,
+          "AUTONOMY": 0,
+          "SENSITIVITY": 2,
+          "SECURITY": 3,
+          "OPENNESS": 0,
+          "REASSURANCE": 0,
+          "ATTUNEMENT": 2,
+          "RECOVERY": 0
+        },
+        "outward": {
+          "WARMTH": 4,
+          "VISIBILITY": 0,
+          "DIRECTNESS": 0,
+          "ADAPTABILITY": 2,
+          "RESERVE": 3,
+          "INITIATIVE": 2,
+          "PLAYFULNESS": 0,
+          "COMPOSURE": 0
+        },
+        "seasonal": {
+          "TRANSITION": 2,
+          "RESTORATION": 0,
+          "CONNECTION": 3,
+          "EXPANSION": 0,
+          "STABILITY": 4,
+          "VISIBILITY": 0
+        }
+      },
+      "signature": {
+        "essential": [
+          "SOC",
+          "SYS",
+          "SEC",
+          "VIG",
+          "CARE"
+        ],
+        "emotional": [
+          "BOND",
+          "SECURITY",
+          "ATTUNEMENT",
+          "SENSITIVITY"
+        ],
+        "outward": [
+          "WARMTH",
+          "RESERVE",
+          "INITIATIVE",
+          "ADAPTABILITY"
+        ],
+        "seasonal": [
+          "STABILITY",
+          "CONNECTION",
+          "TRANSITION"
+        ]
+      }
+    }
+  ]
+}

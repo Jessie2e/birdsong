@@ -1,6 +1,7 @@
 import { djChirps } from "./dj-library";
 import { lazy, Suspense } from "react";
 import { songProgress, unlockedSongRecordings } from "./song-progress";
+const AvianQuiz = lazy(() => import("./AvianQuiz"));
 const LibraryWorkbench = import.meta.env.DEV ? lazy(() => import("./LibraryWorkbench")) : null;
 import AdvancedListening from './AdvancedListening';
 import { useEffect, useRef, useState } from "react";
@@ -1635,11 +1636,12 @@ function AppContent() {
     try {const next=[...previous,claim];localStorage.setItem(WORLD_KEY,JSON.stringify(next));setClaims(next);if(claim.birdId)setDiscoveredBirds(current=>[...new Set([...current,claim.birdId])]);const bird=birds.find(b=>b.id===claim.birdId);window.dispatchEvent(new CustomEvent('birdsong-world-reward',{detail:bird?`${bird.commonName} has joined your world. Find your new card in Your Nest.`:'Milestone completed. Every bird in this Flock is already with you.'}));}
     catch {window.dispatchEvent(new CustomEvent('birdsong-world-reward',{detail:'This browser couldn’t save your Flock reward. You can try this milestone again.'}));}
   }
+  if(screen==='avian')return <Suspense fallback={<main className="screen"><p>Opening your field notes…</p></main>}><AvianQuiz BirdArt={BirdIllustration} onHome={()=>setScreen('home')} onNest={()=>setScreen('sanctuary')}/></Suspense>;
   if(screen==='advanced')return <AdvancedListening history={history} onHome={()=>setScreen('learn')}/>;
   const learningProps={onAdvanced:()=>setScreen('advanced'),onHome:()=>setScreen('home'),onPlay:id=>{setFocusBirdId(typeof id==='string'?id:null);setScreen('game');},onPractice:()=>{setPracticeVisit(false);setPracticeIds(null);setPracticeOutdoor(false);setScreen('practice');},onBadges:()=>setScreen('badges'),onSoundAlikes:()=>setScreen('sound-alikes'),onStudio:()=>navigate('studio'),discoveredBirds,history,sessions,spottedBirds};
   if(screen==='learn')return <LearnScreen {...learningProps}/>;
   if(screen==='explore')return <ExploreWorld onHome={()=>setScreen('home')} onListen={()=>setScreen('listen')} onNearby={()=>setScreen('nearby')} onGuide={()=>setScreen('guide')} onCalls={()=>setScreen('calls')} onMilestone={awardMilestone}/>;
-  if(screen==='sanctuary')return <Sanctuary onHome={()=>setScreen('home')} BirdArt={BirdIllustration} discoveredBirds={discoveredBirds} history={history} spottedBirds={spottedBirds} claims={claims} onMilestone={awardMilestone}/>;
+  if(screen==='sanctuary')return <Sanctuary onQuiz={()=>setScreen('avian')} onHome={()=>setScreen('home')} BirdArt={BirdIllustration} discoveredBirds={discoveredBirds} history={history} spottedBirds={spottedBirds} claims={claims} onMilestone={awardMilestone}/>;
 
   function recordGuess(
     birdId,
